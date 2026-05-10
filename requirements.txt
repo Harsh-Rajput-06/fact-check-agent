@@ -1,0 +1,4 @@
+streamlit
+pdfplumber
+duckduckgo-search>=4.4.3
+pandas
